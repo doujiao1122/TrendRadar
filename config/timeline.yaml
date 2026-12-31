@@ -495,7 +495,7 @@ custom:
       # interests_file: "xxx.txt"                # AI 兴趣文件（可选，位于 config/custom/ai/）
       # filter_method: "keyword"                # 筛选策略（可选: keyword | ai，不填用全局 filter.method）
       push: true
-      report_mode: "daily"         # 周末看全天汇总
+      report_mode: "incremental"         # 周末看全天汇总
       # once 继承 default（push: true）→ 窗口内只推一次
 
     evening_summary:
@@ -508,7 +508,7 @@ custom:
       analyze: true                # 晚间做 AI 分析
       ai_mode: "daily"             # AI 也分析全天内容
       push: true                   # 晚间推送
-      report_mode: "daily"         # 当日全部新闻汇总
+      report_mode: "incremental"         # 当日全部新闻汇总
       # once 继承 default（analyze: true, push: true）→ 只分析/推送一次
 
 
